@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | CyberSec Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <canvas id="canvas-bg"></canvas>
+
+  <nav>
+    <a href="index.html" class="logo"><span>&gt;</span>_CYBER_SEC</a>
+    <ul class="nav-links">
+      <li><a href="index.html">/home</a></li>
+      <li><a href="about.html">/about</a></li>
+      <li><a href="portfolio.html" class="active">/research</a></li>
+      <li><a href="contact.html">/contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h1 class="section-title">Research & Projects</h1>
+    
+    <div class="bento-grid">
+      <div class="bento-item col-6">
+        <div class="panel project-card">
+          <img src="cve.png" alt="CVE Report Visualization" class="project-img">
+          <h3>CVE-2024-XXXXX Discovery</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">
+            Discovered and responsibly disclosed a critical Remote Code Execution (RCE) vulnerability in a widely used enterprise CMS. Authored a comprehensive writeup detailing the exploit chain.
+          </p>
+          <div class="project-tags">
+            <span class="tag">0-Day</span>
+            <span class="tag">Web</span>
+            <span class="tag">RCE</span>
+          </div>
+          <a href="#" class="btn" style="margin-top: auto; text-align: center;">Read Writeup</a>
+        </div>
+      </div>
+
+      <div class="bento-item col-6">
+        <div class="panel project-card">
+          <img src="tool.png" alt="Security Tool Terminal" class="project-img">
+          <h3>Sentinel Scanner v3.4</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">
+            An open-source, highly concurrent vulnerability scanner written in Go. Features custom payload generation and advanced evasion techniques for modern WAFs.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Go</span>
+            <span class="tag">Tooling</span>
+            <span class="tag">Open Source</span>
+          </div>
+          <a href="#" class="btn" style="margin-top: auto; text-align: center;">View on GitHub</a>
+        </div>
+      </div>
+      
+      <div class="bento-item col-12">
+        <div class="panel">
+          <h3>Bug Bounty Hall of Fame</h3>
+          <ul style="margin-top: 1rem; color: var(--text-muted); list-style: none; line-height: 2;">
+            <li><span style="color: var(--primary-glow); font-family: var(--font-mono);">[2023]</span> <strong>TechCorp Inc.</strong> - Critical SSRF to AWS Metadata Exfiltration</li>
+            <li><span style="color: var(--primary-glow); font-family: var(--font-mono);">[2023]</span> <strong>FinServe Global</strong> - Authentication Bypass via JWT manipulation</li>
+            <li><span style="color: var(--primary-glow); font-family: var(--font-mono);">[2022]</span> <strong>CloudNet Services</strong> - Privilege Escalation in Kubernetes Cluster</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

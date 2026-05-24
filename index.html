@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSec | Researcher Portfolio</title>
+  <meta name="description" content="Portfolio of an independent Cybersecurity Researcher and Penetration Tester.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-outline" id="cursor-outline"></div>
+  <canvas id="canvas-bg"></canvas>
+
+  <nav>
+    <a href="#home" class="logo"><span>&gt;</span>_CYBER_SEC</a>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">/home</a></li>
+      <li><a href="#about">/about</a></li>
+      <li><a href="#experience">/experience</a></li>
+      <li><a href="#skills">/skills</a></li>
+      <li><a href="#research">/research</a></li>
+      <li><a href="#tools">/tools</a></li>
+      <li><a href="#bounties">/bounties</a></li>
+      <li><a href="#pricing">/pricing</a></li>
+      <li><a href="#contact">/contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero section-block">
+      <div class="hero-content">
+        <span class="hero-subtitle">System.out.println("Hello World");</span>
+        <h1 class="glitch" data-text="JANE DOE">JANE DOE</h1>
+        <h2 style="color: var(--text-main); margin-top: 10px;">Vulnerability Researcher & Red Teamer</h2>
+        <p class="hero-desc">
+          Specializing in offensive security, zero-day research, and advanced persistent threats (APT). Building tools to break systems before adversaries do.
+        </p>
+        <div class="terminal-box" style="margin-bottom: 2rem;">
+          <div class="terminal-header">
+            <span class="terminal-btn red"></span>
+            <span class="terminal-btn yellow"></span>
+            <span class="terminal-btn green"></span>
+          </div>
+          <div class="terminal-body">
+            <p class="terminal-prompt"><span class="typing-text" data-text="whoami"></span></p>
+            <p style="color: var(--text-muted);">jane_doe</p>
+            <p class="terminal-prompt"><span class="typing-text" data-text="cat skills.txt"></span></p>
+            <p style="color: var(--text-muted);">[+] Reverse Engineering</p>
+            <p style="color: var(--text-muted);">[+] Exploit Development</p>
+            <p style="color: var(--text-muted);">[+] Web App Pentesting</p>
+          </div>
+        </div>
+        <a href="#research" class="btn">View Research Data</a>
+      </div>
+      <div class="hero-image">
+        <img src="avatar.png" alt="Cybersecurity Researcher Avatar">
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="section-block">
+      <h2 class="section-title">About_Me.md</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-12">
+          <div class="panel">
+            <h3>Background Execution</h3>
+            <p style="margin-top: 1rem; color: var(--text-muted);">
+              With over a decade of experience in offensive security, I have dedicated my career to discovering vulnerabilities in critical infrastructure and enterprise applications. I operate under the philosophy that to secure a system, one must first learn how to completely dismantle it. My past engagements include leading red team operations for Fortune 500 companies and contributing significantly to the open-source security tooling community.
+            </p>
+            <h4 style="margin-top: 2rem; color: var(--primary-glow); font-family: var(--font-mono);">Certifications</h4>
+            <ul style="margin-top: 1rem; list-style: none; display: flex; gap: 1rem; flex-wrap: wrap;">
+              <li class="tag">OSCP</li>
+              <li class="tag">OSWE</li>
+              <li class="tag">CISSP</li>
+              <li class="tag">CRTO</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-block">
+      <h2 class="section-title">Execution_Log.log</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-12">
+          <div class="panel">
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">2022 - Present</div>
+                <div class="timeline-content">
+                  <h3 style="color: var(--text-main);">Lead Security Researcher</h3>
+                  <p style="color: var(--primary-glow); font-family: var(--font-mono); font-size: 0.9rem;">NullSec Labs</p>
+                  <p style="color: var(--text-muted); margin-top: 0.5rem;">Leading a team of 5 researchers focusing on finding zero-days in enterprise virtualization software. Published 12 CVEs to date.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2019 - 2022</div>
+                <div class="timeline-content">
+                  <h3 style="color: var(--text-main);">Senior Red Teamer</h3>
+                  <p style="color: var(--primary-glow); font-family: var(--font-mono); font-size: 0.9rem;">Global FinCorp</p>
+                  <p style="color: var(--text-muted); margin-top: 0.5rem;">Simulated advanced persistent threat (APT) attacks against internal networks. Developed custom malware implants to evade EDR.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">2016 - 2019</div>
+                <div class="timeline-content">
+                  <h3 style="color: var(--text-main);">Security Analyst</h3>
+                  <p style="color: var(--primary-glow); font-family: var(--font-mono); font-size: 0.9rem;">Cyber Defense Group</p>
+                  <p style="color: var(--text-muted); margin-top: 0.5rem;">Conducted web application penetration testing and network vulnerability assessments for Fortune 500 clients.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="section-block">
+      <h2 class="section-title">Capabilities_&_Stack</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-4">
+          <div class="panel h-100">
+            <h3 style="color: var(--secondary-glow); font-family: var(--font-mono);">Offensive Security</h3>
+            <ul class="skill-list" style="margin-top: 1rem; color: var(--text-muted);">
+              <li>Exploit Development (0-day)</li>
+              <li>Web App Pentesting</li>
+              <li>Network Intrusion</li>
+              <li>Active Directory Abuse</li>
+              <li>Social Engineering</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bento-item col-4">
+          <div class="panel h-100">
+            <h3 style="color: var(--secondary-glow); font-family: var(--font-mono);">Reverse Engineering</h3>
+            <ul class="skill-list" style="margin-top: 1rem; color: var(--text-muted);">
+              <li>x86/x64 Assembly</li>
+              <li>ARM Architecture</li>
+              <li>Ghidra / IDA Pro</li>
+              <li>Malware Analysis</li>
+              <li>Fuzzing Techniques</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bento-item col-4">
+          <div class="panel h-100">
+            <h3 style="color: var(--secondary-glow); font-family: var(--font-mono);">Languages & Tools</h3>
+            <ul class="skill-list" style="margin-top: 1rem; color: var(--text-muted);">
+              <li>Python, C/C++, Rust, Go</li>
+              <li>Bash Scripting</li>
+              <li>Burp Suite Pro</li>
+              <li>Metasploit Framework</li>
+              <li>Cobalt Strike</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Research Section -->
+    <section id="research" class="section-block">
+      <h2 class="section-title">Zero-Day_Research</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-12">
+          <div class="panel project-card flex-row">
+            <img src="cve.png" alt="CVE Report Visualization" class="project-img-side">
+            <div class="project-content">
+              <h3>CVE-2024-XXXXX Discovery</h3>
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 1rem;">
+                Discovered and responsibly disclosed a critical Remote Code Execution (RCE) vulnerability in a widely used enterprise CMS affecting over 48,000 systems globally.
+              </p>
+              <div class="project-tags" style="margin-top: 1rem;">
+                <span class="tag">0-Day</span>
+                <span class="tag">Web</span>
+                <span class="tag">RCE (CVSS 10.0)</span>
+              </div>
+              <a href="#" class="btn" style="margin-top: 1.5rem;">Read Writeup</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Security Tooling Section -->
+    <section id="tools" class="section-block">
+      <h2 class="section-title">Open_Source_Tooling</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-12">
+          <div class="panel project-card flex-row reverse">
+            <img src="tool.png" alt="Security Tool Terminal" class="project-img-side">
+            <div class="project-content">
+              <h3>Sentinel Scanner v3.4</h3>
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 1rem;">
+                An open-source, highly concurrent vulnerability scanner written in Go. Features custom payload generation, WAF evasion techniques, and distributed scanning architecture.
+              </p>
+              <div class="project-tags" style="margin-top: 1rem;">
+                <span class="tag">Go</span>
+                <span class="tag">Automation</span>
+                <span class="tag">Scanner</span>
+              </div>
+              <a href="#" class="btn" style="margin-top: 1.5rem;">View Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Bug Bounty Section -->
+    <section id="bounties" class="section-block">
+      <h2 class="section-title">Bug_Bounty_Hall_of_Fame</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-12">
+          <div class="panel">
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Recognized by major tech organizations for responsible disclosure of critical vulnerabilities affecting millions of users.</p>
+            <div class="bounty-list">
+              <div class="bounty-item">
+                <div class="bounty-year">[2023]</div>
+                <div class="bounty-company">TechCorp Inc.</div>
+                <div class="bounty-vuln">Critical SSRF to AWS Metadata Exfiltration</div>
+              </div>
+              <div class="bounty-item">
+                <div class="bounty-year">[2023]</div>
+                <div class="bounty-company">FinServe Global</div>
+                <div class="bounty-vuln">Authentication Bypass via JWT signature manipulation</div>
+              </div>
+              <div class="bounty-item">
+                <div class="bounty-year">[2022]</div>
+                <div class="bounty-company">CloudNet Services</div>
+                <div class="bounty-vuln">Privilege Escalation in Kubernetes Cluster via misconfigured RBAC</div>
+              </div>
+              <div class="bounty-item">
+                <div class="bounty-year">[2021]</div>
+                <div class="bounty-company">SocialConnect</div>
+                <div class="bounty-vuln">Stored XSS leading to Account Takeover (ATO)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- 7. Talks and Conferences Section -->
+    <section id="talks" class="section-block">
+      <h2 class="section-title">Talks_&_Publications</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-6">
+          <div class="panel h-100">
+            <h3 style="color: var(--primary-glow);">DEF CON 31</h3>
+            <p style="font-family: var(--font-mono); color: var(--secondary-glow); font-size: 0.9rem; margin-top: 0.5rem;">Las Vegas, NV</p>
+            <p style="color: var(--text-main); margin-top: 1rem; font-weight: 600;">"Evading Next-Gen AV with Rust and Syscalls"</p>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">A deep dive into direct syscall implementation in Rust to bypass modern EDR solutions.</p>
+          </div>
+        </div>
+        <div class="bento-item col-6">
+          <div class="panel h-100">
+            <h3 style="color: var(--primary-glow);">Black Hat USA</h3>
+            <p style="font-family: var(--font-mono); color: var(--secondary-glow); font-size: 0.9rem; margin-top: 0.5rem;">Briefings Speaker</p>
+            <p style="color: var(--text-main); margin-top: 1rem; font-weight: 600;">"The Hidden Attack Surface of IoT Infrastructures"</p>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">Highlighting undocumented APIs in smart home ecosystems and the risks they pose.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section-block">
+      <h2 class="section-title">Service_Tiers.json</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-4">
+          <div class="panel pricing-card h-100">
+            <h3 style="color: var(--text-main);">Web App Pentest</h3>
+            <div class="price"><span class="currency">$</span>3,500<span class="period">/app</span></div>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">Deep dive into a single web application covering OWASP Top 10 and business logic flaws.</p>
+            <ul class="skill-list" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">
+              <li>Manual Exploitation</li>
+              <li>API Testing</li>
+              <li>Detailed Report</li>
+              <li>1 Retest Included</li>
+            </ul>
+            <a href="#contact" class="btn btn-full">Deploy</a>
+          </div>
+        </div>
+        <div class="bento-item col-4">
+          <div class="panel pricing-card h-100 featured">
+            <div class="featured-badge">MOST POPULAR</div>
+            <h3 style="color: var(--text-main);">Internal Red Team</h3>
+            <div class="price"><span class="currency">$</span>10,000<span class="period">/engagement</span></div>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">Full simulation of an adversary inside your network. Assumed breach scenario.</p>
+            <ul class="skill-list" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">
+              <li>Active Directory Abuse</li>
+              <li>EDR Evasion</li>
+              <li>Lateral Movement</li>
+              <li>Executive Debrief</li>
+            </ul>
+            <a href="#contact" class="btn btn-full">Deploy</a>
+          </div>
+        </div>
+        <div class="bento-item col-4">
+          <div class="panel pricing-card h-100">
+            <h3 style="color: var(--text-main);">Retainer / Consult</h3>
+            <div class="price"><span class="currency">$</span>250<span class="period">/hr</span></div>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">On-demand security consulting, architecture review, or incident response assistance.</p>
+            <ul class="skill-list" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">
+              <li>Code Review</li>
+              <li>Threat Modeling</li>
+              <li>Zero-Trust Architecture</li>
+              <li>Flexible Hours</li>
+            </ul>
+            <a href="#contact" class="btn btn-full">Deploy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="section-block">
+      <h2 class="section-title">Establish_Connection</h2>
+      <div class="bento-grid">
+        <div class="bento-item col-6">
+          <div class="panel h-100">
+            <h2>Send a Transmission</h2>
+            <form class="contact-form" style="margin-top: 1.5rem;" onsubmit="event.preventDefault(); alert('Transmission Sent Securely.');">
+              <div class="form-group">
+                <label for="name">Alias / Name</label>
+                <input type="text" id="name" required placeholder="0xAnonymous">
+              </div>
+              <div class="form-group">
+                <label for="email">Return Address</label>
+                <input type="email" id="email" required placeholder="user@secure-mail.com">
+              </div>
+              <div class="form-group">
+                <label for="message">Payload</label>
+                <textarea id="message" required placeholder="Enter encrypted message here..."></textarea>
+              </div>
+              <button type="submit" class="btn">Execute send()</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="bento-item col-6">
+          <div class="panel h-100">
+            <h2>Secure Comms</h2>
+            <p style="margin-top: 1rem; color: var(--text-muted);">
+              For sensitive disclosures, please encrypt your communications using my PGP public key before transmitting.
+            </p>
+            
+            <div class="terminal-box" style="margin-top: 1.5rem;">
+              <div class="terminal-header">
+                <span class="terminal-btn red"></span>
+                <span class="terminal-btn yellow"></span>
+                <span class="terminal-btn green"></span>
+              </div>
+              <div class="terminal-body" style="color: var(--secondary-glow); overflow-wrap: break-word;">
+                <p>-----BEGIN PGP PUBLIC KEY BLOCK-----</p>
+                <p>mQINBGIrY/EBEAC7f... (simulated block)</p>
+                <p>...Qk8vK3/L+w==</p>
+                <p>=B2pA</p>
+                <p>-----END PGP PUBLIC KEY BLOCK-----</p>
+              </div>
+            </div>
+            
+            <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="#" class="btn">GitHub</a>
+              <a href="#" class="btn">Twitter/X</a>
+              <a href="#" class="btn">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>System Initialized: 2026. Data encrypted in transit.</p>
+    <p style="margin-top: 0.5rem; color: var(--primary-glow);">connection closed by foreign host.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Smooth scrolling for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        // Update active class
+        document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+        this.classList.add('active');
+
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    // Update active nav link on scroll
+    window.addEventListener('scroll', () => {
+      let current = '';
+      const sections = document.querySelectorAll('.section-block');
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= (sectionTop - 200)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      document.querySelectorAll('.nav-links a').forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href').includes(current)) {
+          a.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | CyberSec Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <canvas id="canvas-bg"></canvas>
+
+  <nav>
+    <a href="index.html" class="logo"><span>&gt;</span>_CYBER_SEC</a>
+    <ul class="nav-links">
+      <li><a href="index.html">/home</a></li>
+      <li><a href="about.html">/about</a></li>
+      <li><a href="portfolio.html">/research</a></li>
+      <li><a href="contact.html" class="active">/contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h1 class="section-title">Establish_Connection</h1>
+    
+    <div class="bento-grid">
+      <div class="bento-item col-6">
+        <div class="panel h-100">
+          <h2>Send a Transmission</h2>
+          <form class="contact-form" style="margin-top: 1.5rem;" onsubmit="event.preventDefault(); alert('Transmission Sent Securely.');">
+            <div class="form-group">
+              <label for="name">Alias / Name</label>
+              <input type="text" id="name" required placeholder="0xAnonymous">
+            </div>
+            <div class="form-group">
+              <label for="email">Return Address</label>
+              <input type="email" id="email" required placeholder="user@secure-mail.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Payload</label>
+              <textarea id="message" required placeholder="Enter encrypted message here..."></textarea>
+            </div>
+            <button type="submit" class="btn">Execute send()</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="bento-item col-6">
+        <div class="panel h-100">
+          <h2>Secure Comms</h2>
+          <p style="margin-top: 1rem; color: var(--text-muted);">
+            For sensitive disclosures, please encrypt your communications using my PGP public key before transmitting.
+          </p>
+          
+          <div class="terminal-box" style="margin-top: 1.5rem;">
+            <div class="terminal-header">
+              <span class="terminal-btn red"></span>
+              <span class="terminal-btn yellow"></span>
+              <span class="terminal-btn green"></span>
+            </div>
+            <div class="terminal-body" style="color: var(--secondary-glow); overflow-wrap: break-word;">
+              <p>-----BEGIN PGP PUBLIC KEY BLOCK-----</p>
+              <p>mQINBGIrY/EBEAC7f... (simulated block)</p>
+              <p>...Qk8vK3/L+w==</p>
+              <p>=B2pA</p>
+              <p>-----END PGP PUBLIC KEY BLOCK-----</p>
+            </div>
+          </div>
+          
+          <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+            <a href="#" class="btn">GitHub</a>
+            <a href="#" class="btn">Twitter/X</a>
+            <a href="#" class="btn">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
